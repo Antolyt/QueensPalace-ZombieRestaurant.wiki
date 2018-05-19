@@ -1,11 +1,40 @@
 Welcome to the QueensPalace-ZombieRestaurant wiki!
 # ZombieQueen
-
+1. [Assets](#assats)
 1. [Places](#places)
    1. [Kitchen](#kitchen)
    1. [BatelGround](#batelground)
 1. [Indis](#indis)
    1. [AshZombies](#ashzombies)
+## Assets
+### Kitchen
+* Teller
+* Herd
+* Ofen
+* Fritöse
+* Rohes Fleisch 
+	* Keule
+	* Rippchen
+	* ...
+* Fertiges Fleisch
+	* Frittiert
+	* Gerbraten
+	* ...
+* Kullise
+	* Wände
+	* Boden
+	* Ausgabe
+### Battelfield
+* Spieler
+* Zombies
+	* 5 Typen
+	* Ashe Zombvies
+* Waffen
+	* Pistole 
+	* shotgun
+	* MG
+	* ...
+* Munition
 ## Places
 ### Kitchen
 **Overcock**
